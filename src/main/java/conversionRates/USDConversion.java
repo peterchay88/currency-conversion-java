@@ -32,6 +32,7 @@ public class USDConversion {
     public static double convertUsd(double usd, String targetCurrency){
         double convertedAmount = usd * ConversionRates.valueOf(targetCurrency).getRate();
         System.out.println("USD to " + targetCurrency + ": " + RoundNumber.round(convertedAmount));
+        
         return RoundNumber.round(convertedAmount);
     }
 }
