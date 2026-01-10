@@ -1,4 +1,4 @@
-package main.java.rates;
+package rates;
 
 import main.java.helpers.LoadApiKey;
 

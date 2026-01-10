@@ -1,6 +1,6 @@
 package main.java;
 
-import main.java.rates.ExchangeRateFinder;
+import rates.ExchangeRateFinder;
 
 
 public class CurrencyConverter {
